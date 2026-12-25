@@ -4,37 +4,46 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B16,35:101B35,70:123B52,100:00C9A7&text=KRISH%20GUPTA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20BEYOND%20THE%20SURFACE&descSize=14&descAlignY=59&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B16,45:101B35,100:087F75&text=KRISH%20GUPTA&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=ENGINEERING%20BEYOND%20THE%20SURFACE&descSize=14&descAlignY=62&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00D9B5&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Backend-leaning+Engineer;Building+systems%2C+not+just+interfaces;Curious+about+what+happens+under+the+hood" />
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Backend-leaning+Engineer;Building+systems%2C+one+problem+at+a+time;Curious+about+what+happens+under+the+hood" />
+</a>
 
-<br/><br/>
+<br/>
+
+<p>
+  <img src="https://img.shields.io/badge/CSE_UNDERGRAD-101B35?style=flat-square" />
+  <img src="https://img.shields.io/badge/IIIT_SRI_CITY-101B35?style=flat-square" />
+  <img src="https://img.shields.io/badge/OPEN_TO_OPEN_SOURCE-087F75?style=flat-square" />
+</p>
+
+<br/>
 
 <a href="https://github.com/guptakrish490">
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00D9B5" />
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF" />
 </a>
 <a href="https://leetcode.com/u/MjsIZ2lfL7/">
-<img src="https://img.shields.io/badge/LEETCODE-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+  <img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
 </a>
 <a href="https://www.linkedin.com/in/krish--gupta/">
-<img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 <a href="mailto:guptakrish490@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+  <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=guptakrish490&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=guptakrish490&style=flat-square&color=087F75&label=PROFILE+VIEWS" />
 
 <br/><br/>
 
-`CSE UNDERGRAD` &nbsp; · &nbsp; `FULL-STACK DEVELOPMENT` &nbsp; · &nbsp; `BACKEND ENGINEERING`
+<sub>LEARN · BUILD · BREAK · DEBUG · REPEAT</sub>
 
 </div>
-
 <br/>
 
 ## `01 / SYSTEM.IDENTITY` 👨‍💻
@@ -43,14 +52,14 @@
 const krish = {
   education: "B.Tech CSE @ IIIT Sri City",
   role: "Full-Stack Developer",
-  engineeringFocus: "Backend-heavy",
+  focus: "Backend Engineering",
 
   interests: [
     "Backend Architecture",
-    "Databases & Data Management",
-    "Concurrency & Async Processing",
-    "Distributed Systems",
-    "Open Source"
+    "Databases & Query Optimization",
+    "Concurrency & Distributed Systems",
+    "Search & Information Retrieval",
+    "Infrastructure & Open Source"
   ],
 
   philosophy: "Understand the system. Then build it."
@@ -65,18 +74,72 @@ Currently strengthening my backend fundamentals, exploring infrastructure, and b
 
 <br/>
 
+
 ## 🚀 02 / SELECTED.WORK
+
+### 🔍 NovaSearch
+**A search engine built from the ground up.**
+
+Built a search engine with a BFS-based web crawler, content processing pipeline, and PostgreSQL inverted index. Implemented BM25, TF-IDF, and Frequency Ranking, along with query-based sliding-window snippets.
+
+Designed a PostgreSQL-backed crawl queue with concurrent background workers, safe URL claiming using `FOR UPDATE SKIP LOCKED`, and database optimizations.
+
+Deployed the React frontend on Cloudflare Pages, with the API, worker, PostgreSQL, and Redis running through Docker Compose and Cloudflare Tunnel.
+
+Benchmarks: ~9 ms average BM25 search time; ~2,400 requests/sec in an Autocannon API load test (10 connections, 30 seconds).
+
+<p align="left">
+  <img src="https://img.shields.io/badge/TypeScript-0B1720?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/Fastify-0B1720?style=for-the-badge&logo=fastify&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/React-0B1720?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1720?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/Redis-0B1720?style=for-the-badge&logo=redis&logoColor=DC382D" />
+  <img src="https://img.shields.io/badge/Docker-0B1720?style=for-the-badge&logo=docker&logoColor=2496ED" />
+</p>
+
+<p>
+  <a href="https://novasearch-738.pages.dev/">Live Demo</a> ·
+  <a href="https://github.com/guptakrish490/NovaSearch">Source Code</a>
+</p>
+
+---
 
 ### ⚡ FlowForge
 **A fault-tolerant, concurrent background job processing system.**
 
-Built a job processing system focused on reliability and concurrency, featuring PostgreSQL row locking, worker ownership, lease-based recovery, and automatic retries. Benchmarked at approximately **415 jobs/sec**, up from 3.3 jobs/sec — roughly **125× improvement**.
+Built a job processing system focused on reliability and concurrency, featuring PostgreSQL row locking, worker ownership, lease-based recovery, and automatic retries.
+
+Benchmarked at approximately **415 jobs/sec**, up from 3.3 jobs/sec — roughly **125× improvement**.
 
 <p align="left">
   <img src="https://img.shields.io/badge/TypeScript-0B1720?style=for-the-badge&logo=typescript&logoColor=3178C6" />
   <img src="https://img.shields.io/badge/Fastify-0B1720?style=for-the-badge&logo=fastify&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Node.js-0B1720?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
   <img src="https://img.shields.io/badge/PostgreSQL-0B1720?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+</p>
+
+<p>
+  <a href="https://github.com/guptakrish490/FlowForge">Source Code</a>
+</p>
+
+---
+
+### 🌍 Bloom & Roam
+**Backend for a travel and community platform.**
+
+Building a modular backend using TypeScript, Express, and PostgreSQL. Implemented registration, email OTP verification, JWT-based authentication, and cookie-based sessions with authentication middleware.
+
+Email verification includes cryptographically generated OTPs, hashed storage, expiry, attempt limits, and transactional verification.
+
+<p align="left">
+  <img src="https://img.shields.io/badge/TypeScript-0B1720?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/Node.js-0B1720?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+  <img src="https://img.shields.io/badge/Express-0B1720?style=for-the-badge&logo=express&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1720?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+</p>
+
+<p>
+  <a href="https://github.com/guptakrish490/Bloom-Roam-server">Source Code</a>
 </p>
 
 ---
@@ -95,6 +158,11 @@ Built 14+ REST APIs with authentication, refresh-token sessions, HTTP-only cooki
   <img src="https://img.shields.io/badge/Tailwind_CSS-0B1720?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
 </p>
 
+<p>
+  <a href="https://devtrackpro.vercel.app/">Live Demo</a> ·
+  <a href="https://github.com/guptakrish490/DevTrack-Pro">Source Code</a>
+</p>
+
 ---
 
 ### 🧠 CogniLab
@@ -111,18 +179,13 @@ Developed a multi-trial experiment platform with anonymous participant sessions,
   <img src="https://img.shields.io/badge/MongoDB-0B1720?style=for-the-badge&logo=mongodb&logoColor=47A248" />
 </p>
 
+<p>
+  <a href="https://novasearch-738.pages.dev/">Live Demo</a> ·
+  <a href="https://github.com/guptakrish490/CogniLab">Source Code</a>
+</p>
+
 ---
 
-### 📚 StudyShelf
-**A lightweight academic resource organizer.**
-
-Built a simple platform to organize study materials, notes, PDFs, and useful links, with searchable resource cards and browser-based persistence using LocalStorage.
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-0B1720?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS3-0B1720?style=for-the-badge&logo=css3&logoColor=1572B6" />
-  <img src="https://img.shields.io/badge/JavaScript-0B1720?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-</p>
 
 ## `03 / TECHNOLOGY.STACK` ⚙️
 
@@ -147,9 +210,9 @@ Built a simple platform to organize study materials, notes, PDFs, and useful lin
 
 <br/><br/>
 
-### DATABASES
+### DATABASES & INFRASTRUCTURE
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker&theme=dark" />
 
 <br/><br/>
 
@@ -161,17 +224,16 @@ Built a simple platform to organize study materials, notes, PDFs, and useful lin
 
 <br/>
 
-### `ON THE RADAR` 🔭
+### `CURRENTLY EXPLORING` 🔭
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
 <img src="https://img.shields.io/badge/Integration_Testing-6E56CF?style=for-the-badge" />
 <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 <img src="https://img.shields.io/badge/System_Design-00A98F?style=for-the-badge" />
 
+</div>
 </div>
 
 <br/>
