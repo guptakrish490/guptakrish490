@@ -180,7 +180,7 @@ Developed a multi-trial experiment platform with anonymous participant sessions,
 </p>
 
 <p>
-  <a href="https://novasearch-738.pages.dev/">Live Demo</a> ·
+  <a href="https://cognilab-sage.vercel.app/">Live Demo</a> ·
   <a href="https://github.com/guptakrish490/CogniLab">Source Code</a>
 </p>
 
